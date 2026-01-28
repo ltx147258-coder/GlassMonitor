@@ -1,0 +1,1367 @@
+.
+├── app
+├── backup
+├── cache
+├── config
+├── logs
+├── modules
+│   ├── analysis_engine
+│   │   ├── calculators
+│   │   └── signals
+│   ├── data_collector
+│   │   ├── sources
+│   │   └── utils
+│   └── notification
+├── tests
+└── venv
+    ├── bin
+    ├── etc
+    │   └── jupyter
+    │       └── nbconfig
+    │           └── notebook.d
+    ├── include
+    │   └── python3.12
+    ├── lib
+    │   └── python3.12
+    │       └── site-packages
+    │           ├── PIL
+    │           ├── _plotly_utils
+    │           │   └── colors
+    │           ├── _pytest
+    │           │   ├── _code
+    │           │   ├── _io
+    │           │   ├── _py
+    │           │   ├── assertion
+    │           │   ├── config
+    │           │   └── mark
+    │           ├── akshare
+    │           │   ├── air
+    │           │   ├── article
+    │           │   ├── bank
+    │           │   ├── bond
+    │           │   ├── cal
+    │           │   ├── crypto
+    │           │   ├── currency
+    │           │   ├── data
+    │           │   ├── economic
+    │           │   ├── energy
+    │           │   ├── event
+    │           │   ├── file_fold
+    │           │   ├── forex
+    │           │   ├── fortune
+    │           │   ├── fund
+    │           │   ├── futures
+    │           │   ├── futures_derivative
+    │           │   ├── fx
+    │           │   ├── hf
+    │           │   ├── index
+    │           │   ├── interest_rate
+    │           │   ├── movie
+    │           │   ├── news
+    │           │   ├── nlp
+    │           │   ├── option
+    │           │   ├── other
+    │           │   ├── pro
+    │           │   ├── qdii
+    │           │   ├── qhkc
+    │           │   ├── qhkc_web
+    │           │   ├── rate
+    │           │   ├── reits
+    │           │   ├── spot
+    │           │   ├── stock
+    │           │   ├── stock_feature
+    │           │   ├── stock_fundamental
+    │           │   ├── tool
+    │           │   └── utils
+    │           ├── akshare-1.18.20.dist-info
+    │           │   └── licenses
+    │           ├── altair
+    │           │   ├── datasets
+    │           │   │   └── _metadata
+    │           │   ├── expr
+    │           │   ├── jupyter
+    │           │   │   └── js
+    │           │   ├── typing
+    │           │   ├── utils
+    │           │   └── vegalite
+    │           │       └── v6
+    │           │           └── schema
+    │           ├── altair-6.0.0.dist-info
+    │           │   └── licenses
+    │           ├── annotated_types
+    │           ├── annotated_types-0.7.0.dist-info
+    │           │   └── licenses
+    │           ├── anyio
+    │           │   ├── _backends
+    │           │   ├── _core
+    │           │   ├── abc
+    │           │   └── streams
+    │           ├── anyio-4.12.1.dist-info
+    │           │   └── licenses
+    │           ├── attr
+    │           ├── attrs
+    │           ├── attrs-25.4.0.dist-info
+    │           │   └── licenses
+    │           ├── beautifulsoup4-4.14.3.dist-info
+    │           │   └── licenses
+    │           ├── blinker
+    │           ├── blinker-1.9.0.dist-info
+    │           ├── bs4
+    │           │   └── builder
+    │           ├── cachetools
+    │           ├── cachetools-6.2.6.dist-info
+    │           │   └── licenses
+    │           ├── certifi
+    │           ├── certifi-2026.1.4.dist-info
+    │           │   └── licenses
+    │           ├── cffi
+    │           ├── cffi-2.0.0.dist-info
+    │           │   └── licenses
+    │           ├── charset_normalizer
+    │           │   └── cli
+    │           ├── charset_normalizer-3.4.4.dist-info
+    │           │   └── licenses
+    │           ├── click
+    │           ├── click-8.3.1.dist-info
+    │           │   └── licenses
+    │           ├── curl_cffi
+    │           │   └── requests
+    │           ├── curl_cffi-0.14.0.dist-info
+    │           │   └── licenses
+    │           ├── dateutil
+    │           │   ├── parser
+    │           │   ├── tz
+    │           │   └── zoneinfo
+    │           ├── decorator-5.2.1.dist-info
+    │           ├── distro
+    │           ├── distro-1.9.0.dist-info
+    │           ├── et_xmlfile
+    │           ├── et_xmlfile-2.0.0.dist-info
+    │           ├── git
+    │           │   ├── index
+    │           │   ├── objects
+    │           │   │   └── submodule
+    │           │   ├── refs
+    │           │   └── repo
+    │           ├── gitdb
+    │           │   ├── db
+    │           │   ├── test
+    │           │   └── utils
+    │           ├── gitdb-4.0.12.dist-info
+    │           ├── gitpython-3.1.46.dist-info
+    │           │   └── licenses
+    │           ├── google
+    │           │   ├── _upb
+    │           │   └── protobuf
+    │           │       ├── compiler
+    │           │       ├── internal
+    │           │       ├── pyext
+    │           │       ├── testdata
+    │           │       └── util
+    │           ├── h11
+    │           ├── h11-0.16.0.dist-info
+    │           │   └── licenses
+    │           ├── html5lib
+    │           │   ├── _trie
+    │           │   ├── filters
+    │           │   ├── treeadapters
+    │           │   ├── treebuilders
+    │           │   └── treewalkers
+    │           ├── html5lib-1.1.dist-info
+    │           ├── httpcore
+    │           │   ├── _async
+    │           │   ├── _backends
+    │           │   └── _sync
+    │           ├── httpcore-1.0.9.dist-info
+    │           │   └── licenses
+    │           ├── httpx
+    │           │   └── _transports
+    │           ├── httpx-0.28.1.dist-info
+    │           │   └── licenses
+    │           ├── idna
+    │           ├── idna-3.11.dist-info
+    │           │   └── licenses
+    │           ├── iniconfig
+    │           ├── iniconfig-2.3.0.dist-info
+    │           │   └── licenses
+    │           ├── jinja2
+    │           ├── jinja2-3.1.6.dist-info
+    │           │   └── licenses
+    │           ├── jiter
+    │           ├── jiter-0.12.0.dist-info
+    │           │   └── licenses
+    │           ├── jsonpath-0.82.2.dist-info
+    │           ├── jsonschema
+    │           │   ├── benchmarks
+    │           │   │   └── issue232
+    │           │   └── tests
+    │           │       └── typing
+    │           ├── jsonschema-4.26.0.dist-info
+    │           │   └── licenses
+    │           ├── jsonschema_specifications
+    │           │   ├── schemas
+    │           │   │   ├── draft201909
+    │           │   │   │   └── vocabularies
+    │           │   │   ├── draft202012
+    │           │   │   │   └── vocabularies
+    │           │   │   ├── draft3
+    │           │   │   ├── draft4
+    │           │   │   ├── draft6
+    │           │   │   └── draft7
+    │           │   └── tests
+    │           ├── jsonschema_specifications-2025.9.1.dist-info
+    │           │   └── licenses
+    │           ├── lxml
+    │           │   ├── html
+    │           │   ├── includes
+    │           │   │   ├── extlibs
+    │           │   │   ├── libexslt
+    │           │   │   ├── libxml
+    │           │   │   └── libxslt
+    │           │   └── isoschematron
+    │           │       └── resources
+    │           │           ├── rng
+    │           │           └── xsl
+    │           │               └── iso-schematron-xslt1
+    │           ├── lxml-6.0.2.dist-info
+    │           │   └── licenses
+    │           ├── markupsafe
+    │           ├── markupsafe-3.0.3.dist-info
+    │           │   └── licenses
+    │           ├── mini_racer-0.14.0.dist-info
+    │           │   └── licenses
+    │           ├── narwhals
+    │           │   ├── _arrow
+    │           │   ├── _compliant
+    │           │   ├── _dask
+    │           │   ├── _duckdb
+    │           │   ├── _ibis
+    │           │   ├── _interchange
+    │           │   ├── _pandas_like
+    │           │   ├── _polars
+    │           │   ├── _spark_like
+    │           │   ├── _sql
+    │           │   ├── stable
+    │           │   │   ├── v1
+    │           │   │   └── v2
+    │           │   └── testing
+    │           │       └── asserts
+    │           ├── narwhals-2.15.0.dist-info
+    │           │   └── licenses
+    │           ├── numpy
+    │           │   ├── _core
+    │           │   │   ├── include
+    │           │   │   │   └── numpy
+    │           │   │   │       └── random
+    │           │   │   ├── lib
+    │           │   │   │   ├── npy-pkg-config
+    │           │   │   │   └── pkgconfig
+    │           │   │   └── tests
+    │           │   │       ├── data
+    │           │   │       └── examples
+    │           │   │           ├── cython
+    │           │   │           └── limited_api
+    │           │   ├── _pyinstaller
+    │           │   │   └── tests
+    │           │   ├── _typing
+    │           │   ├── _utils
+    │           │   ├── char
+    │           │   ├── core
+    │           │   ├── ctypeslib
+    │           │   ├── doc
+    │           │   ├── f2py
+    │           │   │   ├── _backends
+    │           │   │   ├── src
+    │           │   │   └── tests
+    │           │   │       └── src
+    │           │   │           ├── abstract_interface
+    │           │   │           ├── array_from_pyobj
+    │           │   │           ├── assumed_shape
+    │           │   │           ├── block_docstring
+    │           │   │           ├── callback
+    │           │   │           ├── cli
+    │           │   │           ├── common
+    │           │   │           ├── crackfortran
+    │           │   │           ├── f2cmap
+    │           │   │           ├── isocintrin
+    │           │   │           ├── kind
+    │           │   │           ├── mixed
+    │           │   │           ├── modules
+    │           │   │           │   ├── gh25337
+    │           │   │           │   └── gh26920
+    │           │   │           ├── negative_bounds
+    │           │   │           ├── parameter
+    │           │   │           ├── quoted_character
+    │           │   │           ├── regression
+    │           │   │           ├── return_character
+    │           │   │           ├── return_complex
+    │           │   │           ├── return_integer
+    │           │   │           ├── return_logical
+    │           │   │           ├── return_real
+    │           │   │           ├── routines
+    │           │   │           ├── size
+    │           │   │           ├── string
+    │           │   │           └── value_attrspec
+    │           │   ├── fft
+    │           │   │   └── tests
+    │           │   ├── lib
+    │           │   │   └── tests
+    │           │   │       └── data
+    │           │   ├── linalg
+    │           │   │   └── tests
+    │           │   ├── ma
+    │           │   │   └── tests
+    │           │   ├── matrixlib
+    │           │   │   └── tests
+    │           │   ├── polynomial
+    │           │   │   └── tests
+    │           │   ├── random
+    │           │   │   ├── _examples
+    │           │   │   │   ├── cffi
+    │           │   │   │   ├── cython
+    │           │   │   │   └── numba
+    │           │   │   ├── lib
+    │           │   │   └── tests
+    │           │   │       └── data
+    │           │   ├── rec
+    │           │   ├── strings
+    │           │   ├── testing
+    │           │   │   ├── _private
+    │           │   │   └── tests
+    │           │   ├── tests
+    │           │   └── typing
+    │           │       └── tests
+    │           │           └── data
+    │           │               ├── fail
+    │           │               ├── misc
+    │           │               ├── pass
+    │           │               └── reveal
+    │           ├── numpy-2.4.1.dist-info
+    │           │   └── licenses
+    │           │       └── numpy
+    │           │           ├── _core
+    │           │           │   ├── include
+    │           │           │   │   └── numpy
+    │           │           │   │       └── libdivide
+    │           │           │   └── src
+    │           │           │       ├── common
+    │           │           │       │   └── pythoncapi-compat
+    │           │           │       ├── highway
+    │           │           │       ├── multiarray
+    │           │           │       ├── npysort
+    │           │           │       │   └── x86-simd-sort
+    │           │           │       └── umath
+    │           │           │           └── svml
+    │           │           ├── fft
+    │           │           │   └── pocketfft
+    │           │           ├── linalg
+    │           │           │   └── lapack_lite
+    │           │           ├── ma
+    │           │           └── random
+    │           │               └── src
+    │           │                   ├── distributions
+    │           │                   ├── mt19937
+    │           │                   ├── pcg64
+    │           │                   ├── philox
+    │           │                   ├── sfc64
+    │           │                   └── splitmix64
+    │           ├── openai
+    │           │   ├── _extras
+    │           │   ├── _utils
+    │           │   ├── cli
+    │           │   │   ├── _api
+    │           │   │   │   ├── chat
+    │           │   │   │   └── fine_tuning
+    │           │   │   └── _tools
+    │           │   ├── helpers
+    │           │   ├── lib
+    │           │   │   ├── _parsing
+    │           │   │   └── streaming
+    │           │   │       ├── chat
+    │           │   │       └── responses
+    │           │   ├── resources
+    │           │   │   ├── audio
+    │           │   │   ├── beta
+    │           │   │   │   ├── chatkit
+    │           │   │   │   ├── realtime
+    │           │   │   │   └── threads
+    │           │   │   │       └── runs
+    │           │   │   ├── chat
+    │           │   │   │   └── completions
+    │           │   │   ├── containers
+    │           │   │   │   └── files
+    │           │   │   ├── conversations
+    │           │   │   ├── evals
+    │           │   │   │   └── runs
+    │           │   │   ├── fine_tuning
+    │           │   │   │   ├── alpha
+    │           │   │   │   ├── checkpoints
+    │           │   │   │   └── jobs
+    │           │   │   ├── realtime
+    │           │   │   ├── responses
+    │           │   │   ├── uploads
+    │           │   │   └── vector_stores
+    │           │   └── types
+    │           │       ├── audio
+    │           │       ├── beta
+    │           │       │   ├── chat
+    │           │       │   ├── chatkit
+    │           │       │   ├── realtime
+    │           │       │   └── threads
+    │           │       │       └── runs
+    │           │       ├── chat
+    │           │       │   └── completions
+    │           │       ├── containers
+    │           │       │   └── files
+    │           │       ├── conversations
+    │           │       ├── evals
+    │           │       │   └── runs
+    │           │       ├── fine_tuning
+    │           │       │   ├── alpha
+    │           │       │   ├── checkpoints
+    │           │       │   └── jobs
+    │           │       ├── graders
+    │           │       ├── realtime
+    │           │       ├── responses
+    │           │       ├── shared
+    │           │       ├── shared_params
+    │           │       ├── uploads
+    │           │       ├── vector_stores
+    │           │       └── webhooks
+    │           ├── openai-2.16.0.dist-info
+    │           │   └── licenses
+    │           ├── openpyxl
+    │           │   ├── cell
+    │           │   ├── chart
+    │           │   ├── chartsheet
+    │           │   ├── comments
+    │           │   ├── compat
+    │           │   ├── descriptors
+    │           │   ├── drawing
+    │           │   ├── formatting
+    │           │   ├── formula
+    │           │   ├── packaging
+    │           │   ├── pivot
+    │           │   ├── reader
+    │           │   ├── styles
+    │           │   ├── utils
+    │           │   ├── workbook
+    │           │   │   └── external_link
+    │           │   ├── worksheet
+    │           │   ├── writer
+    │           │   └── xml
+    │           ├── openpyxl-3.1.5.dist-info
+    │           ├── packaging
+    │           │   └── licenses
+    │           ├── packaging-26.0.dist-info
+    │           │   └── licenses
+    │           ├── pandas
+    │           │   ├── _config
+    │           │   ├── _libs
+    │           │   │   ├── tslibs
+    │           │   │   └── window
+    │           │   ├── _testing
+    │           │   ├── api
+    │           │   │   ├── extensions
+    │           │   │   ├── indexers
+    │           │   │   ├── interchange
+    │           │   │   ├── types
+    │           │   │   └── typing
+    │           │   ├── arrays
+    │           │   ├── compat
+    │           │   │   └── numpy
+    │           │   ├── core
+    │           │   │   ├── _numba
+    │           │   │   │   └── kernels
+    │           │   │   ├── array_algos
+    │           │   │   ├── arrays
+    │           │   │   │   ├── arrow
+    │           │   │   │   └── sparse
+    │           │   │   ├── computation
+    │           │   │   ├── dtypes
+    │           │   │   ├── groupby
+    │           │   │   ├── indexers
+    │           │   │   ├── indexes
+    │           │   │   ├── interchange
+    │           │   │   ├── internals
+    │           │   │   ├── methods
+    │           │   │   ├── ops
+    │           │   │   ├── reshape
+    │           │   │   ├── sparse
+    │           │   │   ├── strings
+    │           │   │   ├── tools
+    │           │   │   ├── util
+    │           │   │   └── window
+    │           │   ├── errors
+    │           │   ├── io
+    │           │   │   ├── clipboard
+    │           │   │   ├── excel
+    │           │   │   ├── formats
+    │           │   │   │   └── templates
+    │           │   │   ├── json
+    │           │   │   ├── parsers
+    │           │   │   └── sas
+    │           │   ├── plotting
+    │           │   │   └── _matplotlib
+    │           │   ├── tests
+    │           │   │   ├── api
+    │           │   │   ├── apply
+    │           │   │   ├── arithmetic
+    │           │   │   ├── arrays
+    │           │   │   │   ├── boolean
+    │           │   │   │   ├── categorical
+    │           │   │   │   ├── datetimes
+    │           │   │   │   ├── floating
+    │           │   │   │   ├── integer
+    │           │   │   │   ├── interval
+    │           │   │   │   ├── masked
+    │           │   │   │   ├── numpy_
+    │           │   │   │   ├── period
+    │           │   │   │   ├── sparse
+    │           │   │   │   ├── string_
+    │           │   │   │   └── timedeltas
+    │           │   │   ├── base
+    │           │   │   ├── computation
+    │           │   │   ├── config
+    │           │   │   ├── construction
+    │           │   │   ├── copy_view
+    │           │   │   │   └── index
+    │           │   │   ├── dtypes
+    │           │   │   │   └── cast
+    │           │   │   ├── extension
+    │           │   │   │   ├── array_with_attr
+    │           │   │   │   ├── base
+    │           │   │   │   ├── date
+    │           │   │   │   ├── decimal
+    │           │   │   │   ├── json
+    │           │   │   │   └── list
+    │           │   │   ├── frame
+    │           │   │   │   ├── constructors
+    │           │   │   │   ├── indexing
+    │           │   │   │   └── methods
+    │           │   │   ├── generic
+    │           │   │   ├── groupby
+    │           │   │   │   ├── aggregate
+    │           │   │   │   ├── methods
+    │           │   │   │   └── transform
+    │           │   │   ├── indexes
+    │           │   │   │   ├── base_class
+    │           │   │   │   ├── categorical
+    │           │   │   │   ├── datetimelike_
+    │           │   │   │   ├── datetimes
+    │           │   │   │   │   └── methods
+    │           │   │   │   ├── interval
+    │           │   │   │   ├── multi
+    │           │   │   │   ├── numeric
+    │           │   │   │   ├── object
+    │           │   │   │   ├── period
+    │           │   │   │   │   └── methods
+    │           │   │   │   ├── ranges
+    │           │   │   │   ├── string
+    │           │   │   │   └── timedeltas
+    │           │   │   │       └── methods
+    │           │   │   ├── indexing
+    │           │   │   │   ├── interval
+    │           │   │   │   └── multiindex
+    │           │   │   ├── interchange
+    │           │   │   ├── internals
+    │           │   │   ├── io
+    │           │   │   │   ├── excel
+    │           │   │   │   ├── formats
+    │           │   │   │   │   └── style
+    │           │   │   │   ├── json
+    │           │   │   │   ├── parser
+    │           │   │   │   │   ├── common
+    │           │   │   │   │   ├── dtypes
+    │           │   │   │   │   └── usecols
+    │           │   │   │   ├── pytables
+    │           │   │   │   ├── sas
+    │           │   │   │   └── xml
+    │           │   │   ├── libs
+    │           │   │   ├── plotting
+    │           │   │   │   └── frame
+    │           │   │   ├── reductions
+    │           │   │   ├── resample
+    │           │   │   ├── reshape
+    │           │   │   │   ├── concat
+    │           │   │   │   └── merge
+    │           │   │   ├── scalar
+    │           │   │   │   ├── interval
+    │           │   │   │   ├── period
+    │           │   │   │   ├── timedelta
+    │           │   │   │   │   └── methods
+    │           │   │   │   └── timestamp
+    │           │   │   │       └── methods
+    │           │   │   ├── series
+    │           │   │   │   ├── accessors
+    │           │   │   │   ├── indexing
+    │           │   │   │   └── methods
+    │           │   │   ├── strings
+    │           │   │   ├── tools
+    │           │   │   ├── tseries
+    │           │   │   │   ├── frequencies
+    │           │   │   │   ├── holiday
+    │           │   │   │   └── offsets
+    │           │   │   ├── tslibs
+    │           │   │   ├── util
+    │           │   │   └── window
+    │           │   │       └── moments
+    │           │   ├── tseries
+    │           │   └── util
+    │           │       └── version
+    │           ├── pandas-2.3.3.dist-info
+    │           ├── pillow-12.1.0.dist-info
+    │           │   └── licenses
+    │           ├── pip
+    │           │   ├── _internal
+    │           │   │   ├── cli
+    │           │   │   ├── commands
+    │           │   │   ├── distributions
+    │           │   │   ├── index
+    │           │   │   ├── locations
+    │           │   │   ├── metadata
+    │           │   │   │   └── importlib
+    │           │   │   ├── models
+    │           │   │   ├── network
+    │           │   │   ├── operations
+    │           │   │   │   ├── build
+    │           │   │   │   └── install
+    │           │   │   ├── req
+    │           │   │   ├── resolution
+    │           │   │   │   ├── legacy
+    │           │   │   │   └── resolvelib
+    │           │   │   ├── utils
+    │           │   │   └── vcs
+    │           │   └── _vendor
+    │           │       ├── cachecontrol
+    │           │       │   └── caches
+    │           │       ├── certifi
+    │           │       ├── dependency_groups
+    │           │       ├── distlib
+    │           │       ├── distro
+    │           │       ├── idna
+    │           │       ├── msgpack
+    │           │       ├── packaging
+    │           │       │   └── licenses
+    │           │       ├── pkg_resources
+    │           │       ├── platformdirs
+    │           │       ├── pygments
+    │           │       │   ├── filters
+    │           │       │   ├── formatters
+    │           │       │   ├── lexers
+    │           │       │   └── styles
+    │           │       ├── pyproject_hooks
+    │           │       │   └── _in_process
+    │           │       ├── requests
+    │           │       ├── resolvelib
+    │           │       │   └── resolvers
+    │           │       ├── rich
+    │           │       ├── tomli
+    │           │       ├── tomli_w
+    │           │       ├── truststore
+    │           │       └── urllib3
+    │           │           ├── contrib
+    │           │           │   └── _securetransport
+    │           │           ├── packages
+    │           │           │   └── backports
+    │           │           └── util
+    │           ├── pip-25.3.dist-info
+    │           │   └── licenses
+    │           │       └── src
+    │           │           └── pip
+    │           │               └── _vendor
+    │           │                   ├── cachecontrol
+    │           │                   ├── certifi
+    │           │                   ├── dependency_groups
+    │           │                   ├── distlib
+    │           │                   ├── distro
+    │           │                   ├── idna
+    │           │                   ├── msgpack
+    │           │                   ├── packaging
+    │           │                   ├── pkg_resources
+    │           │                   ├── platformdirs
+    │           │                   ├── pygments
+    │           │                   ├── pyproject_hooks
+    │           │                   ├── requests
+    │           │                   ├── resolvelib
+    │           │                   ├── rich
+    │           │                   ├── tomli
+    │           │                   ├── tomli_w
+    │           │                   ├── truststore
+    │           │                   └── urllib3
+    │           ├── plotly
+    │           │   ├── api
+    │           │   ├── colors
+    │           │   ├── data
+    │           │   ├── express
+    │           │   │   ├── colors
+    │           │   │   ├── data
+    │           │   │   └── trendline_functions
+    │           │   ├── figure_factory
+    │           │   ├── graph_objects
+    │           │   ├── graph_objs
+    │           │   │   ├── bar
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── barpolar
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── box
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── candlestick
+    │           │   │   │   ├── decreasing
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── increasing
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── carpet
+    │           │   │   │   ├── aaxis
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── baxis
+    │           │   │   │   │   └── title
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── choropleth
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── choroplethmap
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── choroplethmapbox
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── cone
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── contour
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── contours
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── contourcarpet
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── contours
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── densitymap
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── densitymapbox
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── funnel
+    │           │   │   │   ├── connector
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   └── marker
+    │           │   │   │       └── colorbar
+    │           │   │   │           └── title
+    │           │   │   ├── funnelarea
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   └── title
+    │           │   │   ├── heatmap
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── histogram
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── histogram2d
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── histogram2dcontour
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── contours
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── icicle
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   └── pathbar
+    │           │   │   ├── image
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── indicator
+    │           │   │   │   ├── delta
+    │           │   │   │   ├── gauge
+    │           │   │   │   │   ├── axis
+    │           │   │   │   │   ├── bar
+    │           │   │   │   │   ├── step
+    │           │   │   │   │   └── threshold
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── number
+    │           │   │   │   └── title
+    │           │   │   ├── isosurface
+    │           │   │   │   ├── caps
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   └── slices
+    │           │   │   ├── layout
+    │           │   │   │   ├── annotation
+    │           │   │   │   │   └── hoverlabel
+    │           │   │   │   ├── coloraxis
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── geo
+    │           │   │   │   │   └── projection
+    │           │   │   │   ├── grid
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legend
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── map
+    │           │   │   │   │   └── layer
+    │           │   │   │   │       └── symbol
+    │           │   │   │   ├── mapbox
+    │           │   │   │   │   └── layer
+    │           │   │   │   │       └── symbol
+    │           │   │   │   ├── newselection
+    │           │   │   │   ├── newshape
+    │           │   │   │   │   ├── label
+    │           │   │   │   │   └── legendgrouptitle
+    │           │   │   │   ├── polar
+    │           │   │   │   │   ├── angularaxis
+    │           │   │   │   │   └── radialaxis
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── scene
+    │           │   │   │   │   ├── annotation
+    │           │   │   │   │   │   └── hoverlabel
+    │           │   │   │   │   ├── camera
+    │           │   │   │   │   ├── xaxis
+    │           │   │   │   │   │   └── title
+    │           │   │   │   │   ├── yaxis
+    │           │   │   │   │   │   └── title
+    │           │   │   │   │   └── zaxis
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selection
+    │           │   │   │   ├── shape
+    │           │   │   │   │   ├── label
+    │           │   │   │   │   └── legendgrouptitle
+    │           │   │   │   ├── slider
+    │           │   │   │   │   └── currentvalue
+    │           │   │   │   ├── smith
+    │           │   │   │   │   ├── imaginaryaxis
+    │           │   │   │   │   └── realaxis
+    │           │   │   │   ├── template
+    │           │   │   │   │   └── data
+    │           │   │   │   ├── ternary
+    │           │   │   │   │   ├── aaxis
+    │           │   │   │   │   │   └── title
+    │           │   │   │   │   ├── baxis
+    │           │   │   │   │   │   └── title
+    │           │   │   │   │   └── caxis
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── title
+    │           │   │   │   │   └── subtitle
+    │           │   │   │   ├── updatemenu
+    │           │   │   │   ├── xaxis
+    │           │   │   │   │   ├── rangeselector
+    │           │   │   │   │   ├── rangeslider
+    │           │   │   │   │   └── title
+    │           │   │   │   └── yaxis
+    │           │   │   │       └── title
+    │           │   │   ├── mesh3d
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── ohlc
+    │           │   │   │   ├── decreasing
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── increasing
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── parcats
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   └── line
+    │           │   │   │       └── colorbar
+    │           │   │   │           └── title
+    │           │   │   ├── parcoords
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── line
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   └── unselected
+    │           │   │   ├── pie
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   └── title
+    │           │   │   ├── sankey
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── link
+    │           │   │   │   │   └── hoverlabel
+    │           │   │   │   └── node
+    │           │   │   │       └── hoverlabel
+    │           │   │   ├── scatter
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── scatter3d
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── line
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   └── projection
+    │           │   │   ├── scattercarpet
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── scattergeo
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── scattergl
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── scattermap
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── scattermapbox
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── scatterpolar
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── scatterpolargl
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── scattersmith
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── scatterternary
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── splom
+    │           │   │   │   ├── dimension
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── streamtube
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── sunburst
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   └── marker
+    │           │   │   │       └── colorbar
+    │           │   │   │           └── title
+    │           │   │   ├── surface
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── contours
+    │           │   │   │   │   ├── x
+    │           │   │   │   │   ├── y
+    │           │   │   │   │   └── z
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── table
+    │           │   │   │   ├── cells
+    │           │   │   │   ├── header
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   └── legendgrouptitle
+    │           │   │   ├── treemap
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   │   └── colorbar
+    │           │   │   │   │       └── title
+    │           │   │   │   └── pathbar
+    │           │   │   ├── violin
+    │           │   │   │   ├── box
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   ├── marker
+    │           │   │   │   ├── selected
+    │           │   │   │   └── unselected
+    │           │   │   ├── volume
+    │           │   │   │   ├── caps
+    │           │   │   │   ├── colorbar
+    │           │   │   │   │   └── title
+    │           │   │   │   ├── hoverlabel
+    │           │   │   │   ├── legendgrouptitle
+    │           │   │   │   └── slices
+    │           │   │   └── waterfall
+    │           │   │       ├── connector
+    │           │   │       ├── decreasing
+    │           │   │       │   └── marker
+    │           │   │       ├── hoverlabel
+    │           │   │       ├── increasing
+    │           │   │       │   └── marker
+    │           │   │       ├── legendgrouptitle
+    │           │   │       └── totals
+    │           │   │           └── marker
+    │           │   ├── io
+    │           │   ├── labextension
+    │           │   │   └── static
+    │           │   ├── matplotlylib
+    │           │   │   ├── mplexporter
+    │           │   │   │   ├── renderers
+    │           │   │   │   └── tests
+    │           │   │   └── tests
+    │           │   ├── offline
+    │           │   ├── package_data
+    │           │   │   ├── datasets
+    │           │   │   └── templates
+    │           │   └── validators
+    │           ├── plotly-6.5.2.dist-info
+    │           │   └── licenses
+    │           ├── pluggy
+    │           ├── pluggy-1.6.0.dist-info
+    │           │   └── licenses
+    │           ├── protobuf-6.33.4.dist-info
+    │           ├── py_mini_racer
+    │           ├── pyarrow
+    │           │   ├── include
+    │           │   │   ├── arrow
+    │           │   │   │   ├── acero
+    │           │   │   │   ├── adapters
+    │           │   │   │   │   ├── orc
+    │           │   │   │   │   └── tensorflow
+    │           │   │   │   ├── array
+    │           │   │   │   ├── c
+    │           │   │   │   ├── compute
+    │           │   │   │   │   └── row
+    │           │   │   │   ├── csv
+    │           │   │   │   ├── dataset
+    │           │   │   │   ├── engine
+    │           │   │   │   │   └── substrait
+    │           │   │   │   ├── extension
+    │           │   │   │   ├── filesystem
+    │           │   │   │   ├── flight
+    │           │   │   │   ├── io
+    │           │   │   │   ├── ipc
+    │           │   │   │   ├── json
+    │           │   │   │   ├── python
+    │           │   │   │   │   └── vendored
+    │           │   │   │   ├── tensor
+    │           │   │   │   ├── testing
+    │           │   │   │   ├── util
+    │           │   │   │   └── vendored
+    │           │   │   │       ├── datetime
+    │           │   │   │       ├── double-conversion
+    │           │   │   │       ├── pcg
+    │           │   │   │       ├── portable-snippets
+    │           │   │   │       ├── safeint
+    │           │   │   │       └── xxhash
+    │           │   │   └── parquet
+    │           │   │       ├── api
+    │           │   │       ├── arrow
+    │           │   │       ├── encryption
+    │           │   │       └── geospatial
+    │           │   ├── includes
+    │           │   ├── interchange
+    │           │   ├── parquet
+    │           │   ├── src
+    │           │   │   └── arrow
+    │           │   │       └── python
+    │           │   │           └── vendored
+    │           │   ├── tests
+    │           │   │   ├── data
+    │           │   │   │   ├── feather
+    │           │   │   │   ├── orc
+    │           │   │   │   └── parquet
+    │           │   │   ├── interchange
+    │           │   │   └── parquet
+    │           │   └── vendored
+    │           ├── pyarrow-23.0.0.dist-info
+    │           ├── pycparser
+    │           ├── pycparser-3.0.dist-info
+    │           │   └── licenses
+    │           ├── pydantic
+    │           │   ├── _internal
+    │           │   ├── deprecated
+    │           │   ├── experimental
+    │           │   ├── plugin
+    │           │   └── v1
+    │           ├── pydantic-2.12.5.dist-info
+    │           │   └── licenses
+    │           ├── pydantic_core
+    │           ├── pydantic_core-2.41.5.dist-info
+    │           │   └── licenses
+    │           ├── pydeck
+    │           │   ├── bindings
+    │           │   ├── data_utils
+    │           │   ├── exceptions
+    │           │   ├── io
+    │           │   │   └── templates
+    │           │   ├── nbextension
+    │           │   │   └── static
+    │           │   ├── types
+    │           │   └── widget
+    │           ├── pydeck-0.9.1.dist-info
+    │           ├── pygments
+    │           │   ├── filters
+    │           │   ├── formatters
+    │           │   ├── lexers
+    │           │   └── styles
+    │           ├── pygments-2.19.2.dist-info
+    │           │   └── licenses
+    │           ├── pysqlcipher3
+    │           │   └── test
+    │           │       └── python3
+    │           ├── pysqlcipher3-1.2.0.dist-info
+    │           │   └── licenses
+    │           ├── pytest
+    │           ├── pytest-9.0.2.dist-info
+    │           │   └── licenses
+    │           ├── python_dateutil-2.9.0.post0.dist-info
+    │           ├── pytz
+    │           │   └── zoneinfo
+    │           │       ├── Africa
+    │           │       ├── America
+    │           │       │   ├── Argentina
+    │           │       │   ├── Indiana
+    │           │       │   ├── Kentucky
+    │           │       │   └── North_Dakota
+    │           │       ├── Antarctica
+    │           │       ├── Arctic
+    │           │       ├── Asia
+    │           │       ├── Atlantic
+    │           │       ├── Australia
+    │           │       ├── Brazil
+    │           │       ├── Canada
+    │           │       ├── Chile
+    │           │       ├── Etc
+    │           │       ├── Europe
+    │           │       ├── Indian
+    │           │       ├── Mexico
+    │           │       ├── Pacific
+    │           │       └── US
+    │           ├── pytz-2025.2.dist-info
+    │           ├── referencing
+    │           │   └── tests
+    │           ├── referencing-0.37.0.dist-info
+    │           │   └── licenses
+    │           ├── requests
+    │           ├── requests-2.32.5.dist-info
+    │           │   └── licenses
+    │           ├── rpds
+    │           ├── rpds_py-0.30.0.dist-info
+    │           │   └── licenses
+    │           ├── six-1.17.0.dist-info
+    │           ├── smmap
+    │           │   └── test
+    │           ├── smmap-5.0.2.dist-info
+    │           ├── sniffio
+    │           │   └── _tests
+    │           ├── sniffio-1.3.1.dist-info
+    │           ├── soupsieve
+    │           ├── soupsieve-2.8.3.dist-info
+    │           │   └── licenses
+    │           ├── streamlit
+    │           │   ├── commands
+    │           │   ├── components
+    │           │   │   ├── lib
+    │           │   │   ├── types
+    │           │   │   ├── v1
+    │           │   │   └── v2
+    │           │   │       └── bidi_component
+    │           │   ├── connections
+    │           │   ├── elements
+    │           │   │   ├── lib
+    │           │   │   └── widgets
+    │           │   ├── external
+    │           │   │   └── langchain
+    │           │   ├── hello
+    │           │   ├── navigation
+    │           │   ├── proto
+    │           │   ├── runtime
+    │           │   │   ├── caching
+    │           │   │   │   └── storage
+    │           │   │   ├── scriptrunner
+    │           │   │   ├── scriptrunner_utils
+    │           │   │   └── state
+    │           │   ├── static
+    │           │   │   └── static
+    │           │   │       ├── css
+    │           │   │       ├── js
+    │           │   │       └── media
+    │           │   ├── testing
+    │           │   │   └── v1
+    │           │   ├── vendor
+    │           │   │   └── pympler
+    │           │   ├── watcher
+    │           │   └── web
+    │           │       └── server
+    │           │           └── starlette
+    │           ├── streamlit-1.53.1.dist-info
+    │           ├── tabulate
+    │           ├── tabulate-0.9.0.dist-info
+    │           ├── tenacity
+    │           │   └── asyncio
+    │           ├── tenacity-9.1.2.dist-info
+    │           │   └── licenses
+    │           ├── toml
+    │           ├── toml-0.10.2.dist-info
+    │           ├── tornado
+    │           │   ├── platform
+    │           │   └── test
+    │           │       ├── csv_translations
+    │           │       ├── gettext_translations
+    │           │       │   └── fr_FR
+    │           │       │       └── LC_MESSAGES
+    │           │       ├── static
+    │           │       │   └── dir
+    │           │       └── templates
+    │           ├── tornado-6.5.4.dist-info
+    │           │   └── licenses
+    │           ├── tqdm
+    │           │   └── contrib
+    │           ├── tqdm-4.67.1.dist-info
+    │           ├── typing_extensions-4.15.0.dist-info
+    │           │   └── licenses
+    │           ├── typing_inspection
+    │           ├── typing_inspection-0.4.2.dist-info
+    │           │   └── licenses
+    │           ├── tzdata
+    │           │   └── zoneinfo
+    │           │       ├── Africa
+    │           │       ├── America
+    │           │       │   ├── Argentina
+    │           │       │   ├── Indiana
+    │           │       │   ├── Kentucky
+    │           │       │   └── North_Dakota
+    │           │       ├── Antarctica
+    │           │       ├── Arctic
+    │           │       ├── Asia
+    │           │       ├── Atlantic
+    │           │       ├── Australia
+    │           │       ├── Brazil
+    │           │       ├── Canada
+    │           │       ├── Chile
+    │           │       ├── Etc
+    │           │       ├── Europe
+    │           │       ├── Indian
+    │           │       ├── Mexico
+    │           │       ├── Pacific
+    │           │       └── US
+    │           ├── tzdata-2025.3.dist-info
+    │           │   └── licenses
+    │           │       └── licenses
+    │           ├── urllib3
+    │           │   ├── contrib
+    │           │   │   └── emscripten
+    │           │   ├── http2
+    │           │   └── util
+    │           ├── urllib3-2.6.3.dist-info
+    │           │   └── licenses
+    │           ├── webencodings
+    │           ├── webencodings-0.5.1.dist-info
+    │           ├── xlrd
+    │           └── xlrd-2.0.2.dist-info
+    └── share
+        └── jupyter
+            ├── labextensions
+            │   └── jupyterlab-plotly
+            │       └── static
+            └── nbextensions
+                └── pydeck
+
+1365 directories

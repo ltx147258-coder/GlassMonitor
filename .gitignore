@@ -1,0 +1,34 @@
+# 虚拟环境
+venv/
+.env/
+
+# 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+.cache/
+
+# 日志
+logs/
+*.log
+
+# 数据
+*.db
+*.db-journal
+backup/
+cache/
+
+# 密钥
+secrets.toml
+*.key
+*.pem
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 系统
+.DS_Store
+Thumbs.db
